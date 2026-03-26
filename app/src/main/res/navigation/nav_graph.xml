@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.campusinfo.ui.home.HomeFragment"
+        android:label="Beranda"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_announcementDetailFragment"
+            app:destination="@id/announcementDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/scheduleFragment"
+        android:name="com.example.campusinfo.ui.schedule.ScheduleFragment"
+        android:label="Jadwal"
+        tools:layout="@layout/fragment_schedule" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.campusinfo.ui.profile.ProfileFragment"
+        android:label="Profil"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/announcementDetailFragment"
+        android:name="com.example.campusinfo.ui.detail.AnnouncementDetailFragment"
+        android:label="Detail Pengumuman"
+        tools:layout="@layout/fragment_announcement_detail">
+        <argument
+            android:name="announcement"
+            app:argType="com.example.campusinfo.model.Announcement" />
+    </fragment>
+</navigation>
